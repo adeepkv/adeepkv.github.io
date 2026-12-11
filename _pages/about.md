@@ -28,6 +28,7 @@ latest_posts:
 ---
 
 I am Adeep Varghese, a PhD research scholar in the Department of Mathematics at BITS Pilani, K. K. Birla Goa Campus. My research lies in algebra and representation theory, where I study module automorphism groups, matrix similarity classes, and orbit and centralizer structures under twisted conjugation actions over quotient rings and discrete valuation rings. Before joining BITS Goa, I completed my M.Sc. at the Department of Mathematics, University of Calicut, and taught undergraduate mathematics as an Assistant Professor in Kerala.
+
 <style>
   .social .contact-icons {
     font-size: 2rem !important;
